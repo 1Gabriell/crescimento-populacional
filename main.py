@@ -103,6 +103,8 @@ def tabela_anual(funcao, ano_ini: int, ano_fim: int, pop: pd.DataFrame) -> pd.Da
              .sort_values("ordem").drop_duplicates("ano").set_index("ano"))
     tabela = pd.DataFrame({"ano": anos, "pop_estimada": np.round(estimada).astype(int)})
     tabela["crescimento"] = tabela["pop_estimada"].diff()
+    # crescimento no ano em % da população do ano anterior
+    tabela["crescimento_pct"] = (100 * tabela["crescimento"] / tabela["pop_estimada"].shift()).round(2)
     tabela["pop_real"] = tabela["ano"].map(reais["pop"])
     tabela["fonte_real"] = tabela["ano"].map(reais["fonte"]).fillna("")
     return tabela
@@ -110,7 +112,8 @@ def tabela_anual(funcao, ano_ini: int, ano_fim: int, pop: pd.DataFrame) -> pd.Da
 
 def imprimir_tabela_anual(tabela: pd.DataFrame) -> None:
     imprimir(tabela, {"pop_estimada": br, "crescimento": lambda v: "+" + br(v)
-                      if v >= 0 else br(v), "pop_real": br})
+                      if v >= 0 else br(v), "crescimento_pct": lambda v: br(v, 2) + "%",
+                      "pop_real": br})
 
 
 # ---------------------------------------------------------------------------
