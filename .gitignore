@@ -10,4 +10,4 @@ dados/*
 !dados/municipios.csv
 
 # PDF explicativo: gerado localmente, não versionado
-saida/explicacao_do_modelo.pdf
+saida/explicacao_do_modelo*.pdf
