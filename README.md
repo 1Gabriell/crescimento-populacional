@@ -66,15 +66,13 @@ main.py             executa tudo a partir dos parâmetros
 graficos.ipynb      notebook com os gráficos e tabelas
 gerar_relatorio.py  gera o PDF explicativo
 test_modelos.py     testes de conferência (pytest)
-saida/              gráficos (PNG), tabelas (CSV) e o PDF
+saida/              gráficos (PNG) e tabelas (CSV)
 ```
 
 ## Documento explicativo (PDF)
 
-[`saida/explicacao_do_modelo.pdf`](saida/explicacao_do_modelo.pdf) explica o
-programa e destrincha todos os cálculos, com os conceitos de Cálculo envolvidos.
-Entre eles: equações diferenciais, otimização, Teorema do Valor Médio e valor
-médio por integral. Para gerar de novo:
+O script `gerar_relatorio.py` gera localmente um PDF que explica o programa e
+destrincha os cálculos:
 
 ```bash
 .venv/bin/python gerar_relatorio.py                    # gera saida/explicacao_do_modelo.pdf

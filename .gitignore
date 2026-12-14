@@ -8,3 +8,6 @@ __pycache__/
 dados/*
 !dados/2919207_*.csv
 !dados/municipios.csv
+
+# PDF explicativo: gerado localmente, não versionado
+saida/explicacao_do_modelo.pdf
