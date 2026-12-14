@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+matplotlib
+pytest
+PyQt6  # opcional: abre as janelas dos gráficos (plt.show)
+ipykernel  # opcional: rodar graficos.ipynb
+reportlab  # opcional: gerar_relatorio.py (PDF explicativo)

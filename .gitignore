@@ -1,0 +1,10 @@
+# Ambiente e caches do Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Cache da API: versiona só Lauro de Freitas (testes offline) e a lista de municípios
+dados/*
+!dados/2919207_*.csv
+!dados/municipios.csv
